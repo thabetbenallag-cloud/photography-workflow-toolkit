@@ -77,12 +77,29 @@ The tool detects hard cuts only. Look at the frames for whips, masks and ramps. 
 
 Chapters: spinning sky 0:26, car bonnet 5:32, road zoom 9:22.
 
-**Not watched.** Only the page (title, chapters, description) could be read. The methods below are our own **[craft]** approach to the chapter names, NOT the creator's steps. Correct them after studying a clip or the tutorial.
+**Seen so far:** a 13 s screen recording (picture only, sound not analysed) of the finished car bonnet effect (video time about 5:35 onward). The creator's After Effects steps were not in it. Spinning sky and road zoom have not been seen: those two are our own **[craft]** guesses from the chapter names.
 
-### Car bonnet (priority)
-- **Film:** clip A, camera low and close as the bonnet passes until it fills the frame. Clip B, the new place, with camera movement in the same direction and at a similar speed. Lock exposure. Film with the car parked or driven by someone else, never while driving.
-- **Build:** put clip B under clip A. On clip A, mask the area behind the bonnet's edge, animate Mask Path along that edge (keyframes every 5-10 frames, then fix between them) and subtract it so clip B appears. Feather 2-6 px, add motion blur, match colour. Cut fully to B when the bonnet leaves the frame.
-- **Local version:** wedding car bonnet: family house > wedding hall.
+### Car bonnet (priority): a texture match, push in > blend > pull out
+**What is on screen** (times from the start of the camera move)
+| Time | Picture |
+|---|---|
+| 0.0-1.4 s | Desert at golden hour. The view pushes fast and down into smooth sand until only orange sand fills the frame |
+| about 1.4-2.3 s | The sand's soft shadows turn into the soft shading of a white car bonnet. The bonnet starts tinted orange, then goes to its real colour. No visible cut or hard edge |
+| about 2.0-4.5 s | The view pulls back, fast then slow: bonnet line, grille, headlight, whole car at sunset |
+
+**Why it works:** both surfaces are smooth, curved and nearly empty; the light and orange colour match; the move does not stop at the join; the join happens at the fastest, softest moment.
+
+**Film:** A = wide shot with a smooth area (sand, wall, fabric, sky). B = object with a smooth curved surface, starting very close, then moving back. Same time of day and light direction. Film 4K or higher: a digital zoom needs the resolution.
+
+**Build [craft: probable method, not confirmed]**
+1. A: keyframe Scale and Position to push into the smooth area, about 1.5 s, accelerating.
+2. B: start scaled up on its smooth surface, then return to 100 % over about 2.5 s, fast then slow.
+3. Overlap A and B by 15-20 frames at the point where both are plain texture. Line up the direction of the shadows.
+4. Put a mask on the top clip with a very large feather (200 px or more) and animate it open. Add a short opacity fade if an edge is still visible.
+5. Tint the start of B towards A's colour (Lumetri or Tint), then animate the tint to 0 over about 20 frames.
+6. Turn on motion blur. Add a low whoosh into the join and a soft hit when B is recognisable.
+
+**Local versions:** white wedding dress fabric > white car bonnet; dune or wheat field > gold velvet gandoura; henna in the bowl > dark coffee.
 
 ### Spinning sky
 - **Film:** clip A tilts up to the sky; clip B starts on the sky and tilts down. Similar sky and light in both.
