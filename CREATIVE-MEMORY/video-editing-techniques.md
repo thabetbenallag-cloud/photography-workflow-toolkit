@@ -73,40 +73,43 @@ The tool detects hard cuts only. Look at the frames for whips, masks and ramps. 
 6. A 15-20 s reel using only the best two
 
 ## 10. Reference from Thabet: "3 INCREDIBLE Mask Transitions | After Effects"
-[Flat Pack FX, 26 June 2023](https://www.youtube.com/watch?v=2QP88oSvMcs). Thabet linked to 8:31, inside the car bonnet chapter.
+[Flat Pack FX, 26 June 2023](https://www.youtube.com/watch?v=2QP88oSvMcs). Studied on 2026-12-30 from the full video supplied by Thabet: frames every 5 s plus close-ups of the settings. **Picture only: the spoken explanation was not heard.** Values are the creator's, for that footage (25 fps, 1080p comp). Use them as a starting point, then adjust by eye.
 
-Chapters: spinning sky 0:26, car bonnet 5:32, road zoom 9:22.
+### A. Car bonnet, 5:32 (priority): sand becomes a car
+Layers, top to bottom: Null > Sand > Adjustment layer > Car.
+1. Overlap the clips by about 1 s: sand on top, car below.
+2. Parent the sand to a null placed on a smooth area. Animate the null: Scale 100 > **212 %** with Position, over about 2.7 s, pushing into the sand.
+3. Car: Scale **232.9 %** and Position -312, -174 so that only bonnet fills the frame > back to 100 % and 960, 540, over about 3 s.
+4. Pen-tool mask on the sand along a natural shadow curve. Mask Feather about **796 px**. Three Mask Path keyframes in about 1 s: sand covers the frame > curve crosses the middle > sand has left the frame.
+5. Ease the movement keyframes so that both moves are fast at the join.
+6. Colour: adjustment layer BETWEEN sand and car, so it only changes the car. Lumetri: Temperature **114**, Tint **-22**, Exposure **-0.5**, Contrast **150**, keyframed to 0 in about 13 frames.
 
-**Seen so far:** a 13 s screen recording (picture only, sound not analysed) of the finished car bonnet effect (video time about 5:35 onward). The creator's After Effects steps were not in it. Spinning sky and road zoom have not been seen: those two are our own **[craft]** guesses from the chapter names.
+**Local versions:** white dress fabric > white car bonnet; wheat field > gold velvet gandoura; henna > dark coffee.
 
-### Car bonnet (priority): a texture match, push in > blend > pull out
-**What is on screen** (times from the start of the camera move)
-| Time | Picture |
-|---|---|
-| 0.0-1.4 s | Desert at golden hour. The view pushes fast and down into smooth sand until only orange sand fills the frame |
-| about 1.4-2.3 s | The sand's soft shadows turn into the soft shading of a white car bonnet. The bonnet starts tinted orange, then goes to its real colour. No visible cut or hard edge |
-| about 2.0-4.5 s | The view pulls back, fast then slow: bonnet line, grille, headlight, whole car at sunset |
+### B. Spinning sky, 0:26: two cities share one sky
+1. City A: mask along the horizon and animate Mask Path to follow it, removing its sky.
+2. Put a separate sky clip underneath.
+3. Parent city A and the sky to a null. Animate Position (tilt up), Scale (in, then out) and Rotation 0 > **180 degrees**.
+4. City B: remove its sky with **Roto Brush** (paint the sky, then invert), Freeze, refine Feather and Shift Edge. Place it over the same sky and parent it to the null at the END of the move, so that it lands upright.
+5. Keyframes to Bezier. Speed graph: one smooth peak in the middle.
+6. Adjustment layer on top with **CC Force Motion Blur**: 8 samples, Shutter Angle **180**.
 
-**Why it works:** both surfaces are smooth, curved and nearly empty; the light and orange colour match; the move does not stop at the join; the join happens at the fastest, softest moment.
+**Film:** drone or wide shots with a clear skyline, plus one wide clean sky shot.
+**Local version:** Souk Ahras by day > the wedding hall at night.
 
-**Film:** A = wide shot with a smooth area (sand, wall, fabric, sky). B = object with a smooth curved surface, starting very close, then moving back. Same time of day and light direction. Film 4K or higher: a digital zoom needs the resolution.
+### C. Road zoom, 9:22: the road opens and reveals another place
+1. Clip A: top-down drone shot with a road straight across the frame. Clip B goes underneath.
+2. Duplicate clip A. Mask one copy to the part below the road's centre line and invert the mask on the other. Animate Mask Path if the road moves.
+3. Slide the lower half down and the upper half up with Position, so the road splits and shows clip B. Keep a full copy of clip A below for the time before the split.
+4. Parent everything to a null: Scale up to a little over 200 % and rotate **180 degrees**, eased, during the split.
+5. Clip B: **Motion Tile**, Output Width **360**, Output Height **290**, **Mirror Edges on**, to hide empty corners while it turns.
+6. Adjustment layer with **CC Force Motion Blur**: 8 samples, Shutter Angle **120**.
 
-**Build [craft: probable method, not confirmed]**
-1. A: keyframe Scale and Position to push into the smooth area, about 1.5 s, accelerating.
-2. B: start scaled up on its smooth surface, then return to 100 % over about 2.5 s, fast then slow.
-3. Overlap A and B by 15-20 frames at the point where both are plain texture. Line up the direction of the shadows.
-4. Put a mask on the top clip with a very large feather (200 px or more) and animate it open. Add a short opacity fade if an edge is still visible.
-5. Tint the start of B towards A's colour (Lumetri or Tint), then animate the tint to 0 over about 20 frames.
-6. Turn on motion blur. Add a low whoosh into the join and a soft hit when B is recognisable.
+**Local version:** drone over the road at dusk > drone over the lit wedding venue.
 
-**Local versions:** white wedding dress fabric > white car bonnet; dune or wheat field > gold velvet gandoura; henna in the bowl > dark coffee.
-
-### Spinning sky
-- **Film:** clip A tilts up to the sky; clip B starts on the sky and tilts down. Similar sky and light in both.
-- **Build:** join them on the sky, mask the skyline, rotate both around the same centre with eased keyframes and motion blur. Scale up enough to hide the corners.
-- **Local version:** Souk Ahras street > drone view.
-
-### Road zoom
-- **Film:** clip A looks straight down a road with a clear vanishing point; clip B is the destination, centred.
-- **Build:** mask the end of the road, place clip B there, then scale both together from that point with an accelerating ease and motion blur until B fills the frame. Use high-resolution footage.
-- **Local version:** empty road at dusk > cortege arriving.
+### What all three share
+- One null drives the whole move.
+- Choose a natural edge for the mask: shadow, horizon or road.
+- Both clips move together through the join; speed peaks at the join.
+- Match colour, or use one shared element such as the sky.
+- Add motion blur last. Hide empty corners with extra scale or Motion Tile.
