@@ -71,3 +71,25 @@ The tool detects hard cuts only. Look at the frames for whips, masks and ramps. 
 4. Mask transition with a person crossing the frame
 5. Tracked 3D title on a building in Souk Ahras
 6. A 15-20 s reel using only the best two
+
+## 10. Reference from Thabet: "3 INCREDIBLE Mask Transitions | After Effects"
+[Flat Pack FX, 26 June 2023](https://www.youtube.com/watch?v=2QP88oSvMcs). Thabet linked to 8:31, inside the car bonnet chapter.
+
+Chapters: spinning sky 0:26, car bonnet 5:32, road zoom 9:22.
+
+**Not watched.** Only the page (title, chapters, description) could be read. The methods below are our own **[craft]** approach to the chapter names, NOT the creator's steps. Correct them after studying a clip or the tutorial.
+
+### Car bonnet (priority)
+- **Film:** clip A, camera low and close as the bonnet passes until it fills the frame. Clip B, the new place, with camera movement in the same direction and at a similar speed. Lock exposure. Film with the car parked or driven by someone else, never while driving.
+- **Build:** put clip B under clip A. On clip A, mask the area behind the bonnet's edge, animate Mask Path along that edge (keyframes every 5-10 frames, then fix between them) and subtract it so clip B appears. Feather 2-6 px, add motion blur, match colour. Cut fully to B when the bonnet leaves the frame.
+- **Local version:** wedding car bonnet: family house > wedding hall.
+
+### Spinning sky
+- **Film:** clip A tilts up to the sky; clip B starts on the sky and tilts down. Similar sky and light in both.
+- **Build:** join them on the sky, mask the skyline, rotate both around the same centre with eased keyframes and motion blur. Scale up enough to hide the corners.
+- **Local version:** Souk Ahras street > drone view.
+
+### Road zoom
+- **Film:** clip A looks straight down a road with a clear vanishing point; clip B is the destination, centred.
+- **Build:** mask the end of the road, place clip B there, then scale both together from that point with an accelerating ease and motion blur until B fills the frame. Use high-resolution footage.
+- **Local version:** empty road at dusk > cortege arriving.
